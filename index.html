@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Ten research chapters on LLM inference, service contracts, request execution, KV-cache memory, continuous batching, parallelism, quantization, reliability, and load testing.">
+  <meta name="description" content="Ten research blogs on LLM inference, service contracts, request execution, KV-cache memory, continuous batching, parallelism, quantization, reliability, and load testing.">
   <meta name="robots" content="index, follow">
   <meta name="author" content="Vikram Kharvi">
   <link rel="canonical" href="https://inference.artofcyberai.com/">
@@ -12,7 +12,7 @@
   <meta property="og:site_name" content="Inference — Art of Cyber AI">
   <meta property="og:locale" content="en_US">
   <meta property="og:title" content="LLM Inference and Model Serving — Vikram Kharvi">
-  <meta property="og:description" content="Ten research chapters on LLM inference, service contracts, request execution, KV-cache memory, continuous batching, parallelism, quantization, reliability, and load testing.">
+  <meta property="og:description" content="Ten research blogs on LLM inference, service contracts, request execution, KV-cache memory, continuous batching, parallelism, quantization, reliability, and load testing.">
   <meta property="og:url" content="https://inference.artofcyberai.com/">
   <meta property="og:image" content="https://artofcyberai.com/og-image.png">
   <meta property="og:image:width" content="1200">
@@ -20,16 +20,16 @@
   <meta property="og:image:alt" content="Vikram Kharvi's applied AI research">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="LLM Inference and Model Serving — Vikram Kharvi">
-  <meta name="twitter:description" content="Ten research chapters on LLM inference, service contracts, request execution, KV-cache memory, continuous batching, parallelism, quantization, reliability, and load testing.">
+  <meta name="twitter:description" content="Ten research blogs on LLM inference, service contracts, request execution, KV-cache memory, continuous batching, parallelism, quantization, reliability, and load testing.">
   <meta name="twitter:image" content="https://artofcyberai.com/og-image.png">
   <link rel="alternate" type="application/atom+xml" title="Art of Cyber AI research feed" href="https://artofcyberai.com/feed.xml">
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Blog","@id":"https://inference.artofcyberai.com/#blog","url":"https://inference.artofcyberai.com/","name":"LLM Inference and Model Serving — Vikram Kharvi","description":"Ten research chapters on LLM inference, service contracts, request execution, KV-cache memory, continuous batching, parallelism, quantization, reliability, and load testing.","inLanguage":"en","image":"https://artofcyberai.com/og-image.png","author":{"@type":"Person","name":"Vikram Kharvi","url":"https://artofcyberai.com/"}}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Blog","@id":"https://inference.artofcyberai.com/#blog","url":"https://inference.artofcyberai.com/","name":"LLM Inference and Model Serving — Vikram Kharvi","description":"Ten research blogs on LLM inference, service contracts, request execution, KV-cache memory, continuous batching, parallelism, quantization, reliability, and load testing.","inLanguage":"en","image":"https://artofcyberai.com/og-image.png","author":{"@type":"Person","name":"Vikram Kharvi","url":"https://artofcyberai.com/"}}</script>
   <title>LLM Inference and Model Serving — Vikram Kharvi</title>
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="styles.css?v=lifecycle2">
 </head>
 <body class="blog-page blog-index-page">
-  <a class="skip-link" href="#chapters">Skip to chapters</a>
+  <a class="skip-link" href="#chapters">Skip to blogs</a>
   <div class="scroll-progress" aria-hidden="true"><span></span></div>
   <div class="paper-grain" aria-hidden="true"></div>
 
@@ -44,16 +44,16 @@
   </nav>
 
   <header class="series-hero">
-    <p class="margin-code" aria-hidden="true">INFERENCE / 10 CHAPTERS</p>
+    <p class="margin-code" aria-hidden="true">INFERENCE / 10 BLOGS</p>
     <div class="reveal is-visible">
       <a class="back-link" href="https://artofcyberai.com/">&larr; Back home</a>
       <p class="eyebrow"><span></span> Memory &middot; scheduling &middot; kernels</p>
       <h1>Keep the GPU busy,<br><em>without losing control.</em></h1>
     </div>
     <div class="series-intro reveal is-visible">
-      <p class="series-count">10 chapters</p>
+      <p class="series-count">10 blogs</p>
       <p>Turn a checkpoint into a reliable service by connecting latency objectives, request execution, cache economics, scheduling, numerical formats, and operational evidence.</p>
-      <a href="#chapters">See every chapter <span>&darr;</span></a>
+      <a href="#chapters">See every blog <span>&darr;</span></a>
     </div>
   </header>
 
@@ -61,23 +61,23 @@
     <section class="title-board tech-board" aria-labelledby="chapters-title">
       <div class="title-board-heading reveal">
         <div>
-          <p class="section-index">Inference / 10 chapters</p>
+          <p class="section-index">Inference / 10 blogs</p>
           <h2 id="chapters-title">Put the model into production</h2>
         </div>
-        <p>Ten chapters follow the full serving path from service-level objectives to realistic load tests and reliable overload behavior.</p>
+        <p>Ten blogs follow the full serving path from service-level objectives to realistic load tests and reliable overload behavior.</p>
       </div>
 
       <ol class="title-list tech-title-list">
-              <li class="title-item is-published reveal"><a href="inference-service-contract.html"><div class="issue-number">01</div><div class="issue-copy"><div class="issue-meta"><span>Chapter 01 · 13 Aug 2026</span><span>4 min read</span></div><h3>Inference Begins With a Service Contract</h3><p>Define time to first token, inter-token latency, end-to-end latency, throughput, availability, workload shape, and cost before selecting hardware.</p></div><span class="issue-action">Read <b>↗</b></span></a></li>
-              <li class="title-item is-published reveal"><a href="inference-request-path.html"><div class="issue-number">02</div><div class="issue-copy"><div class="issue-meta"><span>Chapter 02 · 13 Aug 2026</span><span>4 min read</span></div><h3>Anatomy of an Inference Request</h3><p>Trace admission, tokenization, queueing, batching, model execution, sampling, streaming, cancellation, and observability across explicit boundaries.</p></div><span class="issue-action">Read <b>↗</b></span></a></li>
-              <li class="title-item is-published reveal"><a href="inference-prefill-decode.html"><div class="issue-number">03</div><div class="issue-copy"><div class="issue-meta"><span>Chapter 03 · 13 Aug 2026</span><span>5 min read</span></div><h3>Prefill and Decode Are Different Workloads</h3><p>Separate compute-heavy prompt processing from memory-bound token generation and measure each phase with the metric it controls.</p></div><span class="issue-action">Read <b>↗</b></span></a></li>
-              <li class="title-item is-published reveal"><a href="inference-kv-cache.html"><div class="issue-number">04</div><div class="issue-copy"><div class="issue-meta"><span>Chapter 04 · 13 Aug 2026</span><span>5 min read</span></div><h3>KV-Cache Arithmetic and Memory</h3><p>Calculate cache bytes per token and request, then connect context length, concurrency, paging, eviction, and admission control.</p></div><span class="issue-action">Read <b>↗</b></span></a></li>
-              <li class="title-item is-published reveal"><a href="inference-continuous-batching.html"><div class="issue-number">05</div><div class="issue-copy"><div class="issue-meta"><span>Chapter 05 · 13 Aug 2026</span><span>5 min read</span></div><h3>Continuous Batching and Scheduling</h3><p>Schedule token work rather than whole requests, control queue delay, handle preemption and cancellation, and prevent long prompts from dominating.</p></div><span class="issue-action">Read <b>↗</b></span></a></li>
-              <li class="title-item is-published reveal"><a href="inference-parallelism.html"><div class="issue-number">06</div><div class="issue-copy"><div class="issue-meta"><span>Chapter 06 · 13 Aug 2026</span><span>5 min read</span></div><h3>Parallel Inference Across Accelerators</h3><p>Choose tensor, pipeline, data, or expert parallelism by balancing memory fit, communication volume, latency, throughput, and failure domains.</p></div><span class="issue-action">Read <b>↗</b></span></a></li>
-              <li class="title-item is-published reveal"><a href="inference-quantization.html"><div class="issue-number">07</div><div class="issue-copy"><div class="issue-meta"><span>Chapter 07 · 13 Aug 2026</span><span>5 min read</span></div><h3>Quantization and Numerical Formats</h3><p>Compare weight, activation, and cache precision; measure memory traffic and kernel support while guarding output quality and stability.</p></div><span class="issue-action">Read <b>↗</b></span></a></li>
-              <li class="title-item is-published reveal"><a href="inference-speculative-decoding.html"><div class="issue-number">08</div><div class="issue-copy"><div class="issue-meta"><span>Chapter 08 · 13 Aug 2026</span><span>5 min read</span></div><h3>Speculative Decoding and Latency Levers</h3><p>Use fused kernels, prefix reuse, speculative decoding, and workload-aware tuning only after identifying the phase that dominates latency.</p></div><span class="issue-action">Read <b>↗</b></span></a></li>
-              <li class="title-item is-published reveal"><a href="inference-capacity-reliability.html"><div class="issue-number">09</div><div class="issue-copy"><div class="issue-meta"><span>Chapter 09 · 13 Aug 2026</span><span>5 min read</span></div><h3>Capacity Planning and Reliable Overload</h3><p>Turn memory, token throughput, queue limits, timeouts, retries, backpressure, and degraded modes into an explicit capacity envelope.</p></div><span class="issue-action">Read <b>↗</b></span></a></li>
-              <li class="title-item is-published reveal"><a href="inference-load-testing.html"><div class="issue-number">10</div><div class="issue-copy"><div class="issue-meta"><span>Chapter 10 · 13 Aug 2026</span><span>5 min read</span></div><h3>Load Testing and the Evidence Bundle</h3><p>Benchmark realistic prompt and output distributions, concurrency, streaming, cache pressure, failures, tail latency, quality, and cost together.</p></div><span class="issue-action">Read <b>↗</b></span></a></li>
+              <li class="title-item is-published reveal"><a href="inference-service-contract.html"><div class="issue-number">01</div><div class="issue-copy"><div class="issue-meta"><span>Blog 01 · 13 Aug 2026</span><span>4 min read</span></div><h3>Inference Begins With a Service Contract</h3><p>Define time to first token, inter-token latency, end-to-end latency, throughput, availability, workload shape, and cost before selecting hardware.</p></div><span class="issue-action">Read <b>↗</b></span></a></li>
+              <li class="title-item is-published reveal"><a href="inference-request-path.html"><div class="issue-number">02</div><div class="issue-copy"><div class="issue-meta"><span>Blog 02 · 13 Aug 2026</span><span>4 min read</span></div><h3>Anatomy of an Inference Request</h3><p>Trace admission, tokenization, queueing, batching, model execution, sampling, streaming, cancellation, and observability across explicit boundaries.</p></div><span class="issue-action">Read <b>↗</b></span></a></li>
+              <li class="title-item is-published reveal"><a href="inference-prefill-decode.html"><div class="issue-number">03</div><div class="issue-copy"><div class="issue-meta"><span>Blog 03 · 13 Aug 2026</span><span>5 min read</span></div><h3>Prefill and Decode Are Different Workloads</h3><p>Separate compute-heavy prompt processing from memory-bound token generation and measure each phase with the metric it controls.</p></div><span class="issue-action">Read <b>↗</b></span></a></li>
+              <li class="title-item is-published reveal"><a href="inference-kv-cache.html"><div class="issue-number">04</div><div class="issue-copy"><div class="issue-meta"><span>Blog 04 · 13 Aug 2026</span><span>5 min read</span></div><h3>KV-Cache Arithmetic and Memory</h3><p>Calculate cache bytes per token and request, then connect context length, concurrency, paging, eviction, and admission control.</p></div><span class="issue-action">Read <b>↗</b></span></a></li>
+              <li class="title-item is-published reveal"><a href="inference-continuous-batching.html"><div class="issue-number">05</div><div class="issue-copy"><div class="issue-meta"><span>Blog 05 · 13 Aug 2026</span><span>5 min read</span></div><h3>Continuous Batching and Scheduling</h3><p>Schedule token work rather than whole requests, control queue delay, handle preemption and cancellation, and prevent long prompts from dominating.</p></div><span class="issue-action">Read <b>↗</b></span></a></li>
+              <li class="title-item is-published reveal"><a href="inference-parallelism.html"><div class="issue-number">06</div><div class="issue-copy"><div class="issue-meta"><span>Blog 06 · 13 Aug 2026</span><span>5 min read</span></div><h3>Parallel Inference Across Accelerators</h3><p>Choose tensor, pipeline, data, or expert parallelism by balancing memory fit, communication volume, latency, throughput, and failure domains.</p></div><span class="issue-action">Read <b>↗</b></span></a></li>
+              <li class="title-item is-published reveal"><a href="inference-quantization.html"><div class="issue-number">07</div><div class="issue-copy"><div class="issue-meta"><span>Blog 07 · 13 Aug 2026</span><span>5 min read</span></div><h3>Quantization and Numerical Formats</h3><p>Compare weight, activation, and cache precision; measure memory traffic and kernel support while guarding output quality and stability.</p></div><span class="issue-action">Read <b>↗</b></span></a></li>
+              <li class="title-item is-published reveal"><a href="inference-speculative-decoding.html"><div class="issue-number">08</div><div class="issue-copy"><div class="issue-meta"><span>Blog 08 · 13 Aug 2026</span><span>5 min read</span></div><h3>Speculative Decoding and Latency Levers</h3><p>Use fused kernels, prefix reuse, speculative decoding, and workload-aware tuning only after identifying the phase that dominates latency.</p></div><span class="issue-action">Read <b>↗</b></span></a></li>
+              <li class="title-item is-published reveal"><a href="inference-capacity-reliability.html"><div class="issue-number">09</div><div class="issue-copy"><div class="issue-meta"><span>Blog 09 · 13 Aug 2026</span><span>5 min read</span></div><h3>Capacity Planning and Reliable Overload</h3><p>Turn memory, token throughput, queue limits, timeouts, retries, backpressure, and degraded modes into an explicit capacity envelope.</p></div><span class="issue-action">Read <b>↗</b></span></a></li>
+              <li class="title-item is-published reveal"><a href="inference-load-testing.html"><div class="issue-number">10</div><div class="issue-copy"><div class="issue-meta"><span>Blog 10 · 13 Aug 2026</span><span>5 min read</span></div><h3>Load Testing and the Evidence Bundle</h3><p>Benchmark realistic prompt and output distributions, concurrency, streaming, cache pressure, failures, tail latency, quality, and cost together.</p></div><span class="issue-action">Read <b>↗</b></span></a></li>
             </ol>
     </section>
   </main>
@@ -91,7 +91,7 @@
     <div class="footer-bottom">
       <p>Vikram Kharvi &middot; Applied AI Researcher &amp; Engineer</p>
       <p>California &middot; <span id="local-time">Pacific time</span></p>
-      <a href="#chapters">Back to chapters &uarr;</a>
+      <a href="#chapters">Back to blogs &uarr;</a>
     </div>
   </footer>
 
