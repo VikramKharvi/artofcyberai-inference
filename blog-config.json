@@ -1,0 +1,11 @@
+{
+  "domain": "https://inference.artofcyberai.com",
+  "site_name": "Inference - Art of Cyber AI",
+  "section": "Inference",
+  "slug_prefix": "inference-",
+  "back_label": "All inference blogs",
+  "active_nav": "inference",
+  "cover_label": "INFERENCE",
+  "footer_kicker": "Inference research",
+  "footer_heading": "Schedule the tokens. Measure the service."
+}
